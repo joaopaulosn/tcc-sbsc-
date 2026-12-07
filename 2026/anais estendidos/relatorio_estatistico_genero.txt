@@ -1,0 +1,36 @@
+=== RELATÓRIO ESTATÍSTICO DE GÊNERO E PUBLICAÇÕES DO SBSC (2006-2026) ===
+
+1. DISTRIBUIÇÃO DE GÊNERO DA PRIMEIRA AUTORIA POR CATEGORIA (ANAIS VS. ANAIS ESTENDIDOS)
+-------------------------------------------------------------------------------------
+Valores Absolutos:
+first_author_gender  Feminino  Masculino
+category                                
+Anais                     136        284
+Anais Estendidos           93        114
+
+Percentual por Gênero (Proporção interna de cada coluna):
+first_author_gender  Feminino  Masculino
+category                                
+Anais                   59.39      71.36
+Anais Estendidos        40.61      28.64
+
+2. ANÁLISE DE AUTORIA ÚNICA (TRABALHOS EXCLUSIVOS / SOLO)
+-------------------------------------------------------------------------------------
+Total de artigos de autoria única identificados: 12
+- Autoria única feminina (exclusivos de mulheres): 1 (8.33%)
+- Autoria única masculina (exclusivos de homens): 11 (91.67%)
+
+3. ANÁLISE DE COMPOSIÇÃO DE GÊNERO DAS EQUIPES DE AUTORIA (COAUTORIA)
+-------------------------------------------------------------------------------------
+Total de artigos avaliados na composição: 627
+- Artigos puramente masculinos (100% homens na equipe): 148 (23.60%)
+- Artigos puramente femininos (100% mulheres na equipe): 70 (11.16%)
+- Artigos mistos (coautoria entre homens e mulheres): 409 (65.23%)
+
+4. RESUMO GERAL DO DATASET
+-------------------------------------------------------------------------------------
+Total de artigos na base unificada: 627
+Total de Anais (completos): 420
+Total de Anais Estendidos (relatos): 207
+Primeira autoria feminina total: 229
+Primeira autoria masculina total: 398
