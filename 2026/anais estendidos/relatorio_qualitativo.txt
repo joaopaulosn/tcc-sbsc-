@@ -1,0 +1,55 @@
+============================================================
+RELATÓRIO DE ANÁLISE QUALITATIVA E TEMÁTICA - SBSC (2006-2026)
+============================================================
+
+Carregando o dataset...
+
+Total de artigos analisados: 627
+Distribuição de Gênero na 1ª Autoria:
+first_author_gender
+Masculino    398
+Feminino     229
+Name: count, dtype: int64
+
+============================================================
+ANÁLISE DE PALAVRAS-CHAVE POR GÊNERO (1ª Autoria)
+============================================================
+
+Top 10 Palavras-Chave (Feminino):
+  - colaboração: 24 ocorrências
+  - sistemas colaborativos: 18 ocorrências
+  - redes sociais: 11 ocorrências
+  - cscw: 8 ocorrências
+  - trabalho remoto: 6 ocorrências
+  - interoperabilidade: 6 ocorrências
+  - aprendizagem colaborativa: 6 ocorrências
+  - collaboration: 6 ocorrências
+  - second life: 6 ocorrências
+  - crowdsourcing: 5 ocorrências
+
+Top 10 Palavras-Chave (Masculino):
+  - sistemas colaborativos: 35 ocorrências
+  - colaboração: 34 ocorrências
+  - redes sociais: 23 ocorrências
+  - crowdsourcing: 11 ocorrências
+  - collaboration: 11 ocorrências
+  - cscw: 10 ocorrências
+  - usabilidade: 9 ocorrências
+  - acessibilidade: 9 ocorrências
+  - gestão do conhecimento: 8 ocorrências
+  - covid-19: 8 ocorrências
+
+============================================================
+TERMOS MAIS RELEVANTES NOS RESUMOS (Português)
+============================================================
+
+Termos de maior destaque nos resumos (Feminino):
+['colaboração', 'conhecimento', 'contexto', 'dados', 'desenvolvimento', 'ensino', 'forma', 'objetivo', 'pesquisa', 'projeto', 'software', 'uso']
+
+Termos de maior destaque nos resumos (Masculino):
+['colaboração', 'contexto', 'dados', 'desenvolvimento', 'forma', 'modelo', 'objetivo', 'pesquisa', 'sociais', 'software', 'uso', 'usuários']
+
+============================================================
+Análise qualitativa concluída com sucesso!
+Resultados salvos em: relatorio_qualitativo.txt
+============================================================
